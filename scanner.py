@@ -225,7 +225,7 @@ class GeckoTerminalClient:
             raise RuntimeError("API returned invalid JSON") from exc
 
     def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
-        payload = self._get_json(f"/networks/{network}/new_pools?page=1")
+        payload = self._get_json(f"/networks/{network}/new_pools?page=1&include=base_token,quote_token")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
@@ -238,7 +238,7 @@ class GeckoTerminalClient:
     def get_established_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
         # The network pools endpoint returns pools ranked by current activity/liquidity.
         # This is a practical starter list, not a guarantee that every pool is mature.
-        payload = self._get_json(f"/networks/{network}/pools?page=1")
+        payload = self._get_json(f"/networks/{network}/pools?page=1&include=base_token,quote_token")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
