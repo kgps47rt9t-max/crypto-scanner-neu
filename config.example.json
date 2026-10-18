@@ -1,0 +1,20 @@
+{
+  "networks": [
+    "solana",
+    "eth"
+  ],
+  "new_pools_per_network": 10,
+  "established_pool_addresses": {
+    "solana": [],
+    "eth": []
+  },
+  "poll_interval_seconds": 300,
+  "request_delay_seconds": 1.2,
+  "request_timeout_seconds": 15,
+  "min_liquidity_usd": 10000,
+  "max_pool_age_hours": 24,
+  "medium_liquidity_multiplier": 2.0,
+  "csv_path": "scanner_log.csv",
+  "user_agent": "CryptoScanner-v0.1-readonly",
+  "established_pools_per_network": 5
+}
