@@ -22,7 +22,7 @@ CSV_FIELDS = [
     "base_token_name", "base_token_symbol", "quote_token_name",
     "quote_token_symbol", "base_token_price_usd", "pool_liquidity_usd",
     "volume_24h_usd", "pool_created_at_utc", "pool_age_hours",
-    "risk_level", "risk_reasons", "data_source"
+    "risk_level", "risk_reasons", "candidate_status", "candidate_reasons", "data_source"
 ]
 
 logging.basicConfig(
@@ -78,6 +78,8 @@ class PoolRecord:
     pool_age_hours: Optional[float] = None
     risk_level: str = "UNKNOWN"
     risk_reasons: str = ""
+    candidate_status: str = "REJECT"
+    candidate_reasons: str = ""
     data_source: str = "GeckoTerminal public API"
 
     def to_csv_row(self, observed_at: str) -> dict[str, Any]:
@@ -98,6 +100,8 @@ class PoolRecord:
             "pool_age_hours": round(self.pool_age_hours, 3) if self.pool_age_hours is not None else "",
             "risk_level": self.risk_level,
             "risk_reasons": self.risk_reasons,
+            "candidate_status": self.candidate_status,
+            "candidate_reasons": self.candidate_reasons,
             "data_source": self.data_source,
         })
         return row
@@ -198,6 +202,53 @@ def assess_risk(record: PoolRecord, config: dict[str, Any]) -> PoolRecord:
     return record
 
 
+def assess_candidate(record: PoolRecord, config: dict[str, Any]) -> PoolRecord:
+    """Conservative observation filter; passing is not a buy signal."""
+    reasons: list[str] = []
+    min_liquidity = float(config.get("candidate_min_liquidity_usd", 25000))
+    min_volume = float(config.get("candidate_min_volume_24h_usd", 10000))
+    min_age = float(config.get("candidate_min_age_hours", 24))
+
+    if not record.pool_address:
+        reasons.append("pool address missing")
+    if not record.base_token_symbol or not record.quote_token_symbol:
+        reasons.append("token symbol data missing")
+    if record.base_token_price_usd is None or record.base_token_price_usd <= 0:
+        reasons.append("price missing or non-positive")
+    if record.pool_liquidity_usd is None:
+        reasons.append("liquidity data missing")
+    elif record.pool_liquidity_usd < min_liquidity:
+        reasons.append(f"liquidity below ${min_liquidity:,.0f}")
+    if record.volume_24h_usd is None:
+        reasons.append("24h volume unavailable")
+    elif record.volume_24h_usd < min_volume:
+        reasons.append(f"24h volume below ${min_volume:,.0f}")
+    if record.pool_age_hours is None:
+        reasons.append("pool age unavailable")
+    elif record.pool_age_hours < min_age:
+        reasons.append(f"pool younger than {min_age:g} hours")
+
+    # Treat unknown contract permissions/holder concentration as a blocker for
+    # any "candidate" label. We only create a watchlist, never a buy signal.
+    reasons.append("holder concentration and contract permissions still unverified")
+
+    record.candidate_status = "WATCHLIST_REVIEW" if not any(
+        r in reasons for r in [
+            "pool address missing",
+            "token symbol data missing",
+            "price missing or non-positive",
+            "liquidity data missing",
+            f"liquidity below ${min_liquidity:,.0f}",
+            "24h volume unavailable",
+            f"24h volume below ${min_volume:,.0f}",
+            "pool age unavailable",
+            f"pool younger than {min_age:g} hours",
+        ]
+    ) else "REJECT_FILTER"
+    record.candidate_reasons = "; ".join(reasons)
+    return record
+
+
 class GeckoTerminalClient:
     def __init__(self, timeout: float = 15, delay: float = 1.2, user_agent: str = "CryptoScanner-v0.1-readonly"):
         self.timeout = timeout
@@ -225,7 +276,7 @@ class GeckoTerminalClient:
             raise RuntimeError("API returned invalid JSON") from exc
 
     def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
-        payload = self._get_json(f"/networks/{network}/new_pools?page=1&include=base_token,quote_token")
+        payload = self._get_json(f"/networks/{network}/new_pools?page=1")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
@@ -238,7 +289,7 @@ class GeckoTerminalClient:
     def get_established_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
         # The network pools endpoint returns pools ranked by current activity/liquidity.
         # This is a practical starter list, not a guarantee that every pool is mature.
-        payload = self._get_json(f"/networks/{network}/pools?page=1&include=base_token,quote_token")
+        payload = self._get_json(f"/networks/{network}/pools?page=1")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
@@ -295,6 +346,7 @@ def print_record(record: PoolRecord) -> None:
     print(f"[{record.risk_level}] {record.network} | {label} | Preis {price} | Liquidität {liq} | 24h-Volumen {vol} | Alter {age}")
     print(f"    Pool: {record.pool_address}")
     print(f"    Hinweise: {record.risk_reasons}")
+    print(f"    Filter: {record.candidate_status} | {record.candidate_reasons}")
 
 
 def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
@@ -309,7 +361,7 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
             items = client.get_new_pools(network, limit)
             for item in items:
                 try:
-                    record = assess_risk(extract_pool(network, item), config)
+                    record = assess_candidate(assess_risk(extract_pool(network, item), config), config)
                     key = (network, record.pool_address.lower())
                     if key not in seen:
                         seen.add(key)
@@ -325,7 +377,7 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
             items = client.get_established_pools(network, established_limit)
             for item in items:
                 try:
-                    record = assess_risk(extract_pool(network, item), config)
+                    record = assess_candidate(assess_risk(extract_pool(network, item), config), config)
                     key = (network, record.pool_address.lower())
                     if key not in seen:
                         seen.add(key)
@@ -339,7 +391,7 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
             try:
                 item = client.get_pool(network, str(address))
                 if item:
-                    record = assess_risk(extract_pool(network, item), config)
+                    record = assess_candidate(assess_risk(extract_pool(network, item), config), config)
                     key = (network, record.pool_address.lower())
                     if key not in seen:
                         seen.add(key)
