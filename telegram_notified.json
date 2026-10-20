@@ -1,3 +1,11 @@
 {
-  "notified_pool_keys": []
+  "notified_pool_keys": [
+    "eth:0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
+    "eth:0x90078845bceb849b171873cfbc92db8540e9c803ff57d9d21b1215ec158e79b3",
+    "eth:0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+    "eth:0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+    "eth:0xe500210c7ea6bfd9f69dce044b09ef384ec2b34832f132baec3b418208e3a657",
+    "solana:ascpffyzxmnhhfhqqwawtcrmasguzcjtwyu6os6cqd2r",
+    "solana:f3daausn8mob9swwax4eharrhi2q3xjsckkuupxdvn2i"
+  ]
 }
