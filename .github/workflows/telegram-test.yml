@@ -11,6 +11,21 @@ jobs:
   send-test:
     runs-on: ubuntu-latest
     steps:
+      - name: Check Telegram configuration
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then
+            echo "Fehler: TELEGRAM_BOT_TOKEN ist leer oder fehlt."
+            exit 1
+          fi
+          if [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Fehler: TELEGRAM_CHAT_ID ist leer oder fehlt."
+            exit 1
+          fi
+          echo "Beide Telegram-Secrets sind vorhanden."
+
       - name: Send Telegram test message
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
