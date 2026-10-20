@@ -9,6 +9,8 @@ import logging
 import signal
 import sys
 import time
+import os
+import requests
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
