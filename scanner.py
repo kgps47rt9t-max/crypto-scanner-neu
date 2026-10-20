@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
-"""Read-only GeckoTerminal pool scanner for Solana and Ethereum."""
+"""Read-only GeckoTerminal pool scanner for Solana and Ethereum, with optional Telegram alerts."""
 from __future__ import annotations
 
 import argparse
 import csv
 import json
 import logging
-import signal
+import os
 import sys
 import time
-import os
-import requests
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,6 +24,8 @@ CSV_FIELDS = [
     "volume_24h_usd", "pool_created_at_utc", "pool_age_hours",
     "risk_level", "risk_reasons", "candidate_status", "candidate_reasons", "data_source"
 ]
+STATE_PATH = Path(os.environ.get("TELEGRAM_STATE_FILE", "telegram_notified.json"))
+MAX_MESSAGE_LENGTH = 3900
 
 logging.basicConfig(
     level=logging.INFO,
@@ -43,8 +43,7 @@ def parse_datetime(value: Any) -> Optional[datetime]:
     if not value:
         return None
     try:
-        text = str(value).replace("Z", "+00:00")
-        parsed = datetime.fromisoformat(text)
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
         if parsed.tzinfo is None:
             parsed = parsed.replace(tzinfo=timezone.utc)
         return parsed.astimezone(timezone.utc)
@@ -80,7 +79,7 @@ class PoolRecord:
     pool_age_hours: Optional[float] = None
     risk_level: str = "UNKNOWN"
     risk_reasons: str = ""
-    candidate_status: str = "REJECT"
+    candidate_status: str = "REJECT_FILTER"
     candidate_reasons: str = ""
     data_source: str = "GeckoTerminal public API"
 
@@ -116,9 +115,6 @@ def extract_pool(network: str, item: dict[str, Any]) -> PoolRecord:
     quote_rel = ((rels.get("quote_token") or {}).get("data") or {})
     base_attrs = (item.get("base_token") or {}).get("attributes") or {}
     quote_attrs = (item.get("quote_token") or {}).get("attributes") or {}
-
-    # GeckoTerminal pool responses commonly include token names/symbols in included
-    # objects. If unavailable, keep fields empty rather than guessing.
     included = item.get("_included") or []
     included_by_id = {x.get("id"): (x.get("attributes") or {}) for x in included if x.get("id")}
     base_attrs = included_by_id.get(base_rel.get("id"), base_attrs)
@@ -126,13 +122,12 @@ def extract_pool(network: str, item: dict[str, Any]) -> PoolRecord:
 
     created = parse_datetime(attrs.get("pool_created_at"))
     age = max(0.0, (utc_now() - created).total_seconds() / 3600) if created else None
-
     price = as_float(attrs.get("base_token_price_usd"))
     liquidity = as_float(attrs.get("reserve_in_usd"))
     volume_obj = attrs.get("volume_usd") or {}
     volume = as_float(volume_obj.get("h24") if isinstance(volume_obj, dict) else None)
-
     address = attrs.get("address") or item.get("id", "").split("_", 1)[-1]
+
     return PoolRecord(
         network=network,
         pool_address=str(address or ""),
@@ -172,18 +167,15 @@ def assess_risk(record: PoolRecord, config: dict[str, Any]) -> PoolRecord:
     elif liquidity < min_liquidity * medium_multiplier:
         reasons.append("liquidity only modestly above threshold")
         medium = True
-
     if price is None or price <= 0:
         reasons.append("price missing or non-positive")
         high = True
-
     if volume is None:
         reasons.append("24h volume unavailable")
         medium = True
     elif volume <= 0:
         reasons.append("24h volume is zero")
         medium = True
-
     if record.pool_age_hours is None:
         reasons.append("pool age unavailable")
         medium = True
@@ -191,15 +183,8 @@ def assess_risk(record: PoolRecord, config: dict[str, Any]) -> PoolRecord:
         reasons.append(f"pool younger than {age_limit:g} hours")
         medium = True
 
-    # These fields are not available from the pool endpoint alone.
     reasons.append("holder concentration and contract permissions not verified")
-
-    if high:
-        record.risk_level = "HIGH"
-    elif medium:
-        record.risk_level = "MEDIUM"
-    else:
-        record.risk_level = "LOWER_FLAGS"
+    record.risk_level = "HIGH" if high else ("MEDIUM" if medium else "LOWER_FLAGS")
     record.risk_reasons = "; ".join(reasons)
     return record
 
@@ -230,29 +215,113 @@ def assess_candidate(record: PoolRecord, config: dict[str, Any]) -> PoolRecord:
     elif record.pool_age_hours < min_age:
         reasons.append(f"pool younger than {min_age:g} hours")
 
-    # Treat unknown contract permissions/holder concentration as a blocker for
-    # any "candidate" label. We only create a watchlist, never a buy signal.
     reasons.append("holder concentration and contract permissions still unverified")
-
-    record.candidate_status = "WATCHLIST_REVIEW" if not any(
-        r in reasons for r in [
-            "pool address missing",
-            "token symbol data missing",
-            "price missing or non-positive",
-            "liquidity data missing",
-            f"liquidity below ${min_liquidity:,.0f}",
-            "24h volume unavailable",
-            f"24h volume below ${min_volume:,.0f}",
-            "pool age unavailable",
-            f"pool younger than {min_age:g} hours",
-        ]
-    ) else "REJECT_FILTER"
+    blockers = {
+        "pool address missing", "token symbol data missing",
+        "price missing or non-positive", "liquidity data missing",
+        f"liquidity below ${min_liquidity:,.0f}", "24h volume unavailable",
+        f"24h volume below ${min_volume:,.0f}", "pool age unavailable",
+        f"pool younger than {min_age:g} hours",
+    }
+    record.candidate_status = "REJECT_FILTER" if any(r in blockers for r in reasons) else "WATCHLIST_REVIEW"
     record.candidate_reasons = "; ".join(reasons)
     return record
 
 
+def send_telegram_message(message: str) -> bool:
+    """Send a Telegram message. Secrets are read from environment variables."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        LOG.info("Telegram-Secrets nicht gesetzt; Benachrichtigungen übersprungen.")
+        return False
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    try:
+        response = requests.post(
+            url,
+            data={"chat_id": chat_id, "text": message},
+            timeout=15,
+        )
+        response.raise_for_status()
+        body = response.json()
+        if not body.get("ok"):
+            LOG.warning("Telegram hat die Nachricht nicht bestätigt.")
+            return False
+        return True
+    except (requests.RequestException, ValueError):
+        # Avoid logging URL/request details because the URL contains the bot token.
+        LOG.warning("Telegram-Versand fehlgeschlagen. Bitte Secrets und Bot-Chat prüfen.")
+        return False
+
+
+def load_notified_state(path: Path) -> set[str]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        items = data.get("notified_pool_keys", [])
+        return {str(x) for x in items} if isinstance(items, list) else set()
+    except FileNotFoundError:
+        return set()
+    except (OSError, json.JSONDecodeError):
+        LOG.warning("Telegram-Statusdatei fehlt oder ist ungültig; starte mit leerem Status.")
+        return set()
+
+
+def save_notified_state(path: Path, keys: set[str]) -> None:
+    path.write_text(
+        json.dumps({"notified_pool_keys": sorted(keys)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
+def notify_new_candidates(records: list[PoolRecord], path: Path = STATE_PATH) -> None:
+    """Send once per network+pool address; successful sends are saved for workflow commit."""
+    if not os.environ.get("TELEGRAM_BOT_TOKEN") or not os.environ.get("TELEGRAM_CHAT_ID"):
+        LOG.info("Telegram nicht aktiviert; überspringe Kandidatenbenachrichtigungen.")
+        return
+
+    notified = load_notified_state(path)
+    changed = False
+    for record in records:
+        if record.candidate_status != "WATCHLIST_REVIEW" or not record.pool_address:
+            continue
+        key = f"{record.network}:{record.pool_address.lower()}"
+        if key in notified:
+            continue
+
+        symbol = record.base_token_symbol or record.base_token_name or "Unbekannter Token"
+        quote = record.quote_token_symbol or "?"
+        price = f"${record.base_token_price_usd:,.8g}" if record.base_token_price_usd is not None else "n/a"
+        liquidity = f"${record.pool_liquidity_usd:,.0f}" if record.pool_liquidity_usd is not None else "n/a"
+        volume = f"${record.volume_24h_usd:,.0f}" if record.volume_24h_usd is not None else "n/a"
+        age = f"{record.pool_age_hours:.1f} Stunden" if record.pool_age_hours is not None else "unbekannt"
+        message = (
+            f"🔎 Crypto-Scanner: neuer Watchlist-Kandidat\n"
+            f"Netzwerk: {record.network}\n"
+            f"Token: {symbol}/{quote}\n"
+            f"Preis: {price}\nLiquidität: {liquidity}\n"
+            f"24h-Volumen: {volume}\nPool-Alter: {age}\n"
+            f"Pool-Adresse: {record.pool_address}\n\n"
+            f"Filterstatus: WATCHLIST_REVIEW\n"
+            f"Hinweis: Keine Kaufempfehlung. Holder-Verteilung und Contract-Berechtigungen sind nicht verifiziert."
+        )
+        if len(message) > MAX_MESSAGE_LENGTH:
+            message = message[:MAX_MESSAGE_LENGTH]
+        if send_telegram_message(message):
+            notified.add(key)
+            changed = True
+            LOG.info("Telegram-Benachrichtigung gesendet: %s:%s", record.network, record.pool_address)
+        else:
+            LOG.warning("Kandidat nicht als benachrichtigt markiert; Versand kann später erneut versucht werden.")
+
+    if changed:
+        try:
+            save_notified_state(path, notified)
+        except OSError:
+            LOG.exception("Telegram-Status konnte nicht gespeichert werden; doppelte Meldung ist beim nächsten Lauf möglich.")
+
+
 class GeckoTerminalClient:
-    def __init__(self, timeout: float = 15, delay: float = 1.2, user_agent: str = "CryptoScanner-v0.1-readonly"):
+    def __init__(self, timeout: float = 15, delay: float = 1.2, user_agent: str = "CryptoScanner-v0.2-readonly"):
         self.timeout = timeout
         self.delay = max(0.0, delay)
         self.session = requests.Session()
@@ -278,9 +347,7 @@ class GeckoTerminalClient:
             raise RuntimeError("API returned invalid JSON") from exc
 
     def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
-        payload = self._get_json(
-    f"/networks/{network}/new_pools?page=1&include=base_token,quote_token"
-)
+        payload = self._get_json(f"/networks/{network}/new_pools?page=1&include=base_token,quote_token")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
@@ -291,11 +358,7 @@ class GeckoTerminalClient:
         return result
 
     def get_established_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
-        # The network pools endpoint returns pools ranked by current activity/liquidity.
-        # This is a practical starter list, not a guarantee that every pool is mature.
-        payload = self._get_json(
-    f"/networks/{network}/pools?page=1&include=base_token,quote_token"
-)
+        payload = self._get_json(f"/networks/{network}/pools?page=1&include=base_token,quote_token")
         data = payload.get("data") or []
         included = payload.get("included") or []
         result = []
@@ -306,7 +369,7 @@ class GeckoTerminalClient:
         return result
 
     def get_pool(self, network: str, address: str) -> Optional[dict[str, Any]]:
-        payload = self._get_json(f"/networks/{network}/pools/{address}")
+        payload = self._get_json(f"/networks/{network}/pools/{address}?include=base_token,quote_token")
         item = payload.get("data")
         if not item:
             return None
@@ -331,8 +394,7 @@ def ensure_csv_header(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.stat().st_size == 0:
         with path.open("w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(handle, fieldnames=CSV_FIELDS)
-            writer.writeheader()
+            csv.DictWriter(handle, fieldnames=CSV_FIELDS).writeheader()
 
 
 def append_records(path: Path, records: list[PoolRecord], observed_at: str) -> None:
@@ -364,8 +426,7 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
     for network in config["networks"]:
         LOG.info("Scanne neue Pools auf %s ...", network)
         try:
-            items = client.get_new_pools(network, limit)
-            for item in items:
+            for item in client.get_new_pools(network, limit):
                 try:
                     record = assess_candidate(assess_risk(extract_pool(network, item), config), config)
                     key = (network, record.pool_address.lower())
@@ -380,8 +441,7 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
         established_limit = int(config.get("established_pools_per_network", 5))
         try:
             LOG.info("Scanne zusätzlich aktive/bekannte Pools auf %s ...", network)
-            items = client.get_established_pools(network, established_limit)
-            for item in items:
+            for item in client.get_established_pools(network, established_limit):
                 try:
                     record = assess_candidate(assess_risk(extract_pool(network, item), config), config)
                     key = (network, record.pool_address.lower())
@@ -412,6 +472,10 @@ def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
     except OSError as exc:
         LOG.error("CSV-Protokoll konnte nicht geschrieben werden: %s", exc)
 
+    # Notify after writing the scan results. A successful send is tracked in
+    # telegram_notified.json, which the GitHub workflow commits for future runs.
+    notify_new_candidates(all_records)
+
     print(f"\n=== Scan abgeschlossen: {timestamp} | {len(all_records)} Pool(s) ===")
     if not all_records:
         print("Keine Pools erhalten. API-Erreichbarkeit und Limits prüfen.")
@@ -439,7 +503,7 @@ def main() -> int:
 
     timeout = float(config.get("request_timeout_seconds", 15))
     delay = float(config.get("request_delay_seconds", 1.2))
-    client = GeckoTerminalClient(timeout=timeout, delay=delay, user_agent=str(config.get("user_agent", "CryptoScanner-v0.1-readonly")))
+    client = GeckoTerminalClient(timeout=timeout, delay=delay, user_agent=str(config.get("user_agent", "CryptoScanner-v0.2-readonly")))
     interval = max(30, int(args.interval or config.get("poll_interval_seconds", 300)))
     LOG.info("Read-only Scanner gestartet. Netzwerke: %s. Intervall: %ss.", ", ".join(config["networks"]), interval)
     LOG.info("Es werden keine Wallets verbunden und keine Transaktionen ausgeführt.")
