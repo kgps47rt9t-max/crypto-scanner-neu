@@ -218,7 +218,19 @@ def append_terminal_loss(state: dict, pos: dict, closed_at: datetime, reason: st
         "notes": "Konservative Testannahme nach wiederholtem Kursausfall; kein Beweis, dass der Token real wertlos ist.",
     })
 
+def valid_candidate(row: dict[str, str]) -> bool:
+    try:
+        age = float(row.get("pool_age_hours", ""))
+        liquidity = float(row.get("pool_liquidity_usd", ""))
+    except (ValueError, TypeError):
+        return False
 
+    return (
+        row.get("candidate_status") == "WATCHLIST_REVIEW"
+        and row.get("network") in {"solana", "eth"}
+        and 0 <= age <= 168
+        and liquidity >= 10000
+    )
 def get_latest_candidates() -> list[dict[str, str]]:
     rows = read_rows(SCANNER_LOG_PATH)
     if not rows:
@@ -227,14 +239,8 @@ def get_latest_candidates() -> list[dict[str, str]]:
     return [
         row for row in rows
         if row.get("observed_at_utc") == latest_stamp
-        and row.get("candidate_status") == "WATCHLIST_REVIEW"
-        and row.get("network") in {"solana", "eth"}
-        and row.get("pool_age_hours")
-        and float(row["pool_age_hours"]) <= 168
-        and row.get("pool_liquidity_usd")
-        and float(row["pool_liquidity_usd"]) >= 10000
+        and valid_candidate(row)
     ]
-
 
 
 def record_equity(state: dict, current_prices: dict[str, float], now: datetime,
