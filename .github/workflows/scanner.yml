@@ -1,6 +1,6 @@
 name: Crypto Scanner
 
-‘on’:
+on:
 schedule:
 - cron: “13,43 * * * *”
 workflow_dispatch:
