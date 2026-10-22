@@ -1,0 +1,2 @@
+opened_at_utc,closed_at_utc,network,pool_address,pool_name,token_symbol,entry_price_usd,exit_price_usd,position_usd,estimated_cost_per_side_pct,quantity_after_entry_costs,exit_reason,gross_price_change_pct,net_pnl_usd,status,notes
+2026-10-22T16:02:01.566646+00:00,2026-10-22T17:53:41.918475+00:00,solana,GS1bQcY4W3ScfJMo5Ch9c1xggBUqNpvjoWY7Yc7pJGdL,MONEYBIZ / SOL,MONEYBIZ,0.000235933798199,0.000152733283745,20.00,0.50,84345.694224,STOP_LOSS_THRESHOLD_CROSSED,-35.2643,-7.1820,CLOSED,Verkauf zum tatsächlich abgerufenen Kurs; Schwelle kann übersprungen worden sein.
