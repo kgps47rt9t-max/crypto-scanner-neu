@@ -229,7 +229,12 @@ def get_latest_candidates() -> list[dict[str, str]]:
         if row.get("observed_at_utc") == latest_stamp
         and row.get("candidate_status") == "WATCHLIST_REVIEW"
         and row.get("network") in {"solana", "eth"}
+        and row.get("pool_age_hours")
+        and float(row["pool_age_hours"]) <= 168
+        and row.get("pool_liquidity_usd")
+        and float(row["pool_liquidity_usd"]) >= 10000
     ]
+
 
 
 def record_equity(state: dict, current_prices: dict[str, float], now: datetime,
