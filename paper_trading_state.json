@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T16:02:01.566632+00:00",
-  "cash_usd": 892.817982874341,
+  "cash_usd": 872.817982874341,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T16:02:01.566646+00:00",
@@ -9,8 +9,8 @@
       "pool_name": "TTWO / USDC",
       "token_symbol": "TTWO",
       "entry_price_usd": 210.47139353325161,
-      "last_price_usd": 210.7247952183554,
-      "last_price_at_utc": "2026-10-22T17:53:41.918475+00:00",
+      "last_price_usd": 210.4299846116419,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.09454966618471156
     },
@@ -21,8 +21,8 @@
       "pool_name": "USDC / WETH 0.01%",
       "token_symbol": "USDC",
       "entry_price_usd": 0.999824688879683,
-      "last_price_usd": 0.998843254915572,
-      "last_price_at_utc": "2026-10-22T17:53:41.918475+00:00",
+      "last_price_usd": 0.999670559237089,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 19.903489303007927
     },
@@ -33,8 +33,8 @@
       "pool_name": "BALANCE / ETH 0.3%",
       "token_symbol": "BALANCE",
       "entry_price_usd": 0.0558681922447418,
-      "last_price_usd": 0.0537329002226442,
-      "last_price_at_utc": "2026-10-22T17:53:41.918475+00:00",
+      "last_price_usd": 0.0542019405894983,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 356.19552379328945
     },
@@ -45,8 +45,8 @@
       "pool_name": "WETH / USDT 0.01%",
       "token_symbol": "WETH",
       "entry_price_usd": 2396.9,
-      "last_price_usd": 2378.23,
-      "last_price_at_utc": "2026-10-22T17:53:41.918475+00:00",
+      "last_price_usd": 2375.9,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.008302390587842629
     },
@@ -57,10 +57,22 @@
       "pool_name": "USDT / ETH 0.01%",
       "token_symbol": "USDT",
       "entry_price_usd": 0.999086997091027,
-      "last_price_usd": 0.997834106530719,
-      "last_price_at_utc": "2026-10-22T17:53:41.918475+00:00",
+      "last_price_usd": 0.997796294646592,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 19.918185361176217
+    },
+    {
+      "opened_at_utc": "2026-10-22T18:19:11.225017+00:00",
+      "network": "solana",
+      "pool_address": "BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV",
+      "pool_name": "wXMR / SOL",
+      "token_symbol": "wXMR",
+      "entry_price_usd": 613.8799775231598,
+      "last_price_usd": 613.8799775231598,
+      "last_price_at_utc": "2026-10-22T18:19:11.225017+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 0.03241676016261539
     }
   ],
   "seen_pools": [
@@ -69,7 +81,8 @@
     "eth:0xe0554a476a092703abdb3ef35c80e0d76d32939f",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
     "eth:0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
-    "eth:0x2287a9620adcbf6250dc71be9ee9b2d3a1ec85a464fc6f5c06669e8d07b61bba"
+    "eth:0x2287a9620adcbf6250dc71be9ee9b2d3a1ec85a464fc6f5c06669e8d07b61bba",
+    "solana:bfkbqt4yfzptzytthqaynmjdjyduvfapxuytmgnaqexv"
   ],
   "realized_pnl_usd": -7.182017125658941,
   "missing_price_events": {},
