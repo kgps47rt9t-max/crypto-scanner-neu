@@ -1,0 +1,37 @@
+{
+  "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
+  "cash_usd": 960.0,
+  "positions": [
+    {
+      "opened_at_utc": "2026-10-22T18:51:33.664388+00:00",
+      "network": "solana",
+      "pool_address": "GS1bQcY4W3ScfJMo5Ch9c1xggBUqNpvjoWY7Yc7pJGdL",
+      "pool_name": "MONEYBIZ / SOL",
+      "token_symbol": "MONEYBIZ",
+      "entry_price_usd": 0.0001489477346042733,
+      "last_price_usd": 0.0001489477346042733,
+      "last_price_at_utc": "2026-10-22T18:51:33.664388+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 133603.91182095272
+    },
+    {
+      "opened_at_utc": "2026-10-22T18:51:33.664388+00:00",
+      "network": "eth",
+      "pool_address": "0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
+      "pool_name": "BALANCE / ETH 0.3%",
+      "token_symbol": "BALANCE",
+      "entry_price_usd": 0.0532069751794835,
+      "last_price_usd": 0.0532069751794835,
+      "last_price_at_utc": "2026-10-22T18:51:33.664388+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 374.01111288268453
+    }
+  ],
+  "seen_pools": [
+    "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
+    "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03"
+  ],
+  "realized_pnl_usd": 0.0,
+  "missing_price_events": {},
+  "test_status": "RUNNING"
+}
