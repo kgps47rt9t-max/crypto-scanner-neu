@@ -51,7 +51,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f telegram_notified.json paper_trading_state.json paper_trades.csv paper_equity.csv
+          for file in telegram_notified.json paper_trading_state.json paper_trades.csv paper_equity.csv; do
+            if [ -f "$file" ]; then
+              git add -f "$file"
+            fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "Update scanner and paper trading data"
             git push
