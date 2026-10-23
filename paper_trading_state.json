@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 975.2660435887913,
+  "cash_usd": 955.2660435887913,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,17 +9,30 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 608.1603737462721,
-      "last_price_at_utc": "2026-10-23T11:15:35.308864+00:00",
+      "last_price_usd": 607.5819391016773,
+      "last_price_at_utc": "2026-10-23T11:30:45.620928+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
+    },
+    {
+      "opened_at_utc": "2026-10-23T11:30:45.620928+00:00",
+      "network": "solana",
+      "pool_address": "7qeR6mS37VjJJTfKaoB6dXonV4hzQkzoyRzxExkX9AhR",
+      "pool_name": "USDF / SOL",
+      "token_symbol": "USDF",
+      "entry_price_usd": 0.3615308616857098,
+      "last_price_usd": 0.3615308616857098,
+      "last_price_at_utc": "2026-10-23T11:30:45.620928+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 55.04371025812922
     }
   ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
     "solana:ds6caqybql7gjdatf9cvh189s9ef1mz7dktrsov7rwem",
-    "solana:bfkbqt4yfzptzytthqaynmjdjyduvfapxuytmgnaqexv"
+    "solana:bfkbqt4yfzptzytthqaynmjdjyduvfapxuytmgnaqexv",
+    "solana:7qer6ms37vjjjtfkaob6dxonv4hzqkzoyrzxexkx9ahr"
   ],
   "realized_pnl_usd": -4.733956411208716,
   "missing_price_events": {},
