@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 935.2660435887913,
+  "cash_usd": 952.9169524315377,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 607.5376885365744,
-      "last_price_at_utc": "2026-10-23T14:15:36.920833+00:00",
+      "last_price_usd": 605.7527402045177,
+      "last_price_at_utc": "2026-10-23T14:30:44.815608+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,22 +21,10 @@
       "pool_name": "USDF / SOL",
       "token_symbol": "USDF",
       "entry_price_usd": 0.3615308616857098,
-      "last_price_usd": 0.389131760127628,
-      "last_price_at_utc": "2026-10-23T14:15:36.920833+00:00",
+      "last_price_usd": 0.3897842746918891,
+      "last_price_at_utc": "2026-10-23T14:30:44.815608+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 55.04371025812922
-    },
-    {
-      "opened_at_utc": "2026-10-23T13:45:34.668184+00:00",
-      "network": "eth",
-      "pool_address": "0xc35f3719b53532525af10b4a1fbfd251b91e02d46f9d18b71b106ffeffb11d27",
-      "pool_name": "ZC / ETH",
-      "token_symbol": "ZC",
-      "entry_price_usd": 0.00052358485210728,
-      "last_price_usd": 0.000507394907258296,
-      "last_price_at_utc": "2026-10-23T14:15:36.920833+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 38007.21109464524
     }
   ],
   "seen_pools": [
@@ -47,7 +35,7 @@
     "solana:7qer6ms37vjjjtfkaob6dxonv4hzqkzoyrzxexkx9ahr",
     "eth:0xc35f3719b53532525af10b4a1fbfd251b91e02d46f9d18b71b106ffeffb11d27"
   ],
-  "realized_pnl_usd": -4.733956411208716,
+  "realized_pnl_usd": -7.083047568462376,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
