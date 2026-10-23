@@ -346,38 +346,43 @@ class GeckoTerminalClient:
         except ValueError as exc:
             raise RuntimeError("API returned invalid JSON") from exc
 
-    def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
+def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
         result = []
         seen = set()
         included = []
 
-        for page in range(1, 4):
+        if limit <= 0:
+            return result
+
+        for page in range(1, 11):
             payload = self._get_json(
                 f"/networks/{network}/new_pools?page={page}&include=base_token,quote_token"
             )
             data = payload.get("data") or []
             included.extend(payload.get("included") or [])
 
+            if not data:
+                break
+
             for item in data:
                 address = item.get("id")
-                if address in seen:
+                if not address or address in seen:
                     continue
+
                 seen.add(address)
+                result.append(dict(item))
 
-                copy = dict(item)
-                copy["_included"] = included
-                result.append(copy)
+                if len(result) >= limit:
+                    break
 
-                if len(result) >= max(0, limit):
-                    return result
-
-            if not data:
+            if len(result) >= limit:
                 break
 
         for item in result:
             item["_included"] = included
 
         return result
+
 
     def get_established_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
         payload = self._get_json(f"/networks/{network}/pools?page=1&include=base_token,quote_token")
