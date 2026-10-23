@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 952.9169524315377,
+  "cash_usd": 956.7812627927632,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,22 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 596.9640852558081,
-      "last_price_at_utc": "2026-10-23T18:15:33.634225+00:00",
+      "last_price_usd": 594.7654656778103,
+      "last_price_at_utc": "2026-10-23T18:30:46.094293+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
     {
-      "opened_at_utc": "2026-10-23T11:30:45.620928+00:00",
-      "network": "solana",
-      "pool_address": "7qeR6mS37VjJJTfKaoB6dXonV4hzQkzoyRzxExkX9AhR",
-      "pool_name": "USDF / SOL",
-      "token_symbol": "USDF",
-      "entry_price_usd": 0.3615308616857098,
-      "last_price_usd": 0.4311673808502028,
-      "last_price_at_utc": "2026-10-23T18:15:33.634225+00:00",
+      "opened_at_utc": "2026-10-23T18:30:46.094293+00:00",
+      "network": "eth",
+      "pool_address": "0x8d5288b22eaef3084df16159d5491de6140e95ea",
+      "pool_name": "DACITY / WETH 0.01%",
+      "token_symbol": "DACITY",
+      "entry_price_usd": 0.0200593133962305,
+      "last_price_usd": 0.0200593133962305,
+      "last_price_at_utc": "2026-10-23T18:30:46.094293+00:00",
       "position_usd": 20.0,
-      "quantity_after_entry_costs": 55.04371025812922
+      "quantity_after_entry_costs": 992.0578838824844
     }
   ],
   "seen_pools": [
@@ -33,9 +33,10 @@
     "solana:ds6caqybql7gjdatf9cvh189s9ef1mz7dktrsov7rwem",
     "solana:bfkbqt4yfzptzytthqaynmjdjyduvfapxuytmgnaqexv",
     "solana:7qer6ms37vjjjtfkaob6dxonv4hzqkzoyrzxexkx9ahr",
-    "eth:0xc35f3719b53532525af10b4a1fbfd251b91e02d46f9d18b71b106ffeffb11d27"
+    "eth:0xc35f3719b53532525af10b4a1fbfd251b91e02d46f9d18b71b106ffeffb11d27",
+    "eth:0x8d5288b22eaef3084df16159d5491de6140e95ea"
   ],
-  "realized_pnl_usd": -7.083047568462376,
+  "realized_pnl_usd": -3.218737207236842,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
