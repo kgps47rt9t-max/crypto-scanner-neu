@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 595.0454112481981,
-      "last_price_at_utc": "2026-10-23T18:45:35.131317+00:00",
+      "last_price_usd": 595.2778234869711,
+      "last_price_at_utc": "2026-10-23T19:00:57.430935+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "DACITY / WETH 0.01%",
       "token_symbol": "DACITY",
       "entry_price_usd": 0.0200593133962305,
-      "last_price_usd": 0.0199777243452068,
-      "last_price_at_utc": "2026-10-23T18:45:35.131317+00:00",
+      "last_price_usd": 0.0195943236538048,
+      "last_price_at_utc": "2026-10-23T19:00:57.430935+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 992.0578838824844
     }
