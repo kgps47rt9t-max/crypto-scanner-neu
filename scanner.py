@@ -346,7 +346,7 @@ class GeckoTerminalClient:
         except ValueError as exc:
             raise RuntimeError("API returned invalid JSON") from exc
 
-def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
+    def get_new_pools(self, network: str, limit: int) -> list[dict[str, Any]]:
         result = []
         seen = set()
         included = []
