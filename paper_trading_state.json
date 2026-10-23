@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 956.7812627927632,
+  "cash_usd": 936.7812627927632,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 596.191029266602,
-      "last_price_at_utc": "2026-10-23T19:15:33.985381+00:00",
+      "last_price_usd": 594.9924713026405,
+      "last_price_at_utc": "2026-10-23T19:30:44.734324+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,10 +21,22 @@
       "pool_name": "DACITY / WETH 0.01%",
       "token_symbol": "DACITY",
       "entry_price_usd": 0.0200593133962305,
-      "last_price_usd": 0.0199383190568759,
-      "last_price_at_utc": "2026-10-23T19:15:33.985381+00:00",
+      "last_price_usd": 0.0195318009711138,
+      "last_price_at_utc": "2026-10-23T19:30:44.734324+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 992.0578838824844
+    },
+    {
+      "opened_at_utc": "2026-10-23T19:30:44.734324+00:00",
+      "network": "solana",
+      "pool_address": "6KGbV6LxuATyk32jUaRuujgW63jmEJLezgyUxMqFWER7",
+      "pool_name": "McRib / SOL",
+      "token_symbol": "McRib",
+      "entry_price_usd": 0.00104971736740403,
+      "last_price_usd": 0.00104971736740403,
+      "last_price_at_utc": "2026-10-23T19:30:44.734324+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 18957.483812250393
     }
   ],
   "seen_pools": [
@@ -34,7 +46,8 @@
     "solana:bfkbqt4yfzptzytthqaynmjdjyduvfapxuytmgnaqexv",
     "solana:7qer6ms37vjjjtfkaob6dxonv4hzqkzoyrzxexkx9ahr",
     "eth:0xc35f3719b53532525af10b4a1fbfd251b91e02d46f9d18b71b106ffeffb11d27",
-    "eth:0x8d5288b22eaef3084df16159d5491de6140e95ea"
+    "eth:0x8d5288b22eaef3084df16159d5491de6140e95ea",
+    "solana:6kgbv6lxuatyk32juaruujgw63jmejlezgyuxmqfwer7"
   ],
   "realized_pnl_usd": -3.218737207236842,
   "missing_price_events": {},
