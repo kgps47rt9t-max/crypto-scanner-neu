@@ -419,7 +419,7 @@ def print_record(record: PoolRecord) -> None:
 
 def scan_once(config: dict[str, Any], client: Any) -> list[PoolRecord]:
     all_records: list[PoolRecord] = []
-    limit = int(config.get("new_pools_per_network", 10))
+    limit = int(config.get("new_pools_per_network", 1000))
     established = config.get("established_pool_addresses") or {}
     seen: set[tuple[str, str]] = set()
 
