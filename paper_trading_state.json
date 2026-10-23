@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 954.1276859346189,
+  "cash_usd": 971.6635643611343,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,10 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 592.568237470336,
-      "last_price_at_utc": "2026-10-23T20:30:46.398813+00:00",
+      "last_price_usd": 591.4077091683599,
+      "last_price_at_utc": "2026-10-23T20:45:34.523101+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
-    },
-    {
-      "opened_at_utc": "2026-10-23T19:30:44.734324+00:00",
-      "network": "solana",
-      "pool_address": "6KGbV6LxuATyk32jUaRuujgW63jmEJLezgyUxMqFWER7",
-      "pool_name": "McRib / SOL",
-      "token_symbol": "McRib",
-      "entry_price_usd": 0.00104971736740403,
-      "last_price_usd": 0.001126647906409109,
-      "last_price_at_utc": "2026-10-23T20:30:46.398813+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 18957.483812250393
     }
   ],
   "seen_pools": [
@@ -37,7 +25,7 @@
     "eth:0x8d5288b22eaef3084df16159d5491de6140e95ea",
     "solana:6kgbv6lxuatyk32juaruujgw63jmejlezgyuxmqfwer7"
   ],
-  "realized_pnl_usd": -5.872314065381143,
+  "realized_pnl_usd": -8.336435638865787,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
