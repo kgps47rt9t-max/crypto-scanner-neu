@@ -1,4 +1,4 @@
 date_utc,cash_usd,open_positions,open_position_value_usd,total_equity_usd,realized_pnl_usd,unrealized_pnl_usd,stale_positions,unpriced_positions,test_day
 2026-10-22,975.2660,1,19.3268,994.5928,-4.7340,-0.6732,0,0,1
 2026-10-23,971.6636,1,18.9295,990.5931,-8.3364,-1.0705,0,0,2
-2026-10-24,951.6636,2,41.2438,992.9073,-8.3364,1.2438,0,0,3
+2026-10-24,951.6636,2,40.9332,992.5968,-8.3364,0.9332,0,0,3
