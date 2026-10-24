@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 612.2954565769468,
-      "last_price_at_utc": "2026-10-24T23:00:54.315310+00:00",
+      "last_price_usd": 610.3470204559995,
+      "last_price_at_utc": "2026-10-24T23:15:33.340933+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "AOP / SOL",
       "token_symbol": "AOP",
       "entry_price_usd": 0.003126089437098061,
-      "last_price_usd": 0.0032508945764428347,
-      "last_price_at_utc": "2026-10-24T23:00:54.315310+00:00",
+      "last_price_usd": 0.0033074851217651685,
+      "last_price_at_utc": "2026-10-24T23:15:33.340933+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 6365.780762329406
     }
