@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 604.6158134297427,
-      "last_price_at_utc": "2026-10-24T19:30:50.229471+00:00",
+      "last_price_usd": 605.4720605712113,
+      "last_price_at_utc": "2026-10-24T19:45:36.946816+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "XTO / SOL",
       "token_symbol": "XTO",
       "entry_price_usd": 0.26087679258184865,
-      "last_price_usd": 0.3055588385902325,
-      "last_price_at_utc": "2026-10-24T19:30:50.229471+00:00",
+      "last_price_usd": 0.30613586793156916,
+      "last_price_at_utc": "2026-10-24T19:45:36.946816+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 76.28121996998443
     },
@@ -33,8 +33,8 @@
       "pool_name": "XTO / SOL",
       "token_symbol": "XTO",
       "entry_price_usd": 0.050153247625904375,
-      "last_price_usd": 0.054640560305601354,
-      "last_price_at_utc": "2026-10-24T19:30:50.229471+00:00",
+      "last_price_usd": 0.054899444530312945,
+      "last_price_at_utc": "2026-10-24T19:45:36.946816+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 396.7838762593224
     },
@@ -45,8 +45,8 @@
       "pool_name": "YMB / DJT",
       "token_symbol": "YMB",
       "entry_price_usd": 0.00023082474192361762,
-      "last_price_usd": 0.00023142757248157392,
-      "last_price_at_utc": "2026-10-24T19:30:50.229471+00:00",
+      "last_price_usd": 0.00023554759989177025,
+      "last_price_at_utc": "2026-10-24T19:45:36.946816+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 86212.59503708282
     }
