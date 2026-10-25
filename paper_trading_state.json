@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 958.5529415516719,
+  "cash_usd": 970.8419680079928,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,10 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 601.1968194968891,
-      "last_price_at_utc": "2026-10-25T10:30:44.214753+00:00",
+      "last_price_usd": 600.3993519943225,
+      "last_price_at_utc": "2026-10-25T10:45:33.076187+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
-    },
-    {
-      "opened_at_utc": "2026-10-25T10:30:44.214753+00:00",
-      "network": "eth",
-      "pool_address": "0x805a46c1c0071a900f92199471ee9d6f4cd558e0",
-      "pool_name": "SXSI / WETH",
-      "token_symbol": "SXSI",
-      "entry_price_usd": 8.70752207726114e-05,
-      "last_price_usd": 8.70752207726114e-05,
-      "last_price_at_utc": "2026-10-25T10:30:44.214753+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 228538.0366932051
     }
   ],
   "seen_pools": [
@@ -42,7 +30,7 @@
     "solana:6eagmvh6scwgfwdpbgduwzvryvjpehkxek4ob742w337",
     "eth:0x805a46c1c0071a900f92199471ee9d6f4cd558e0"
   ],
-  "realized_pnl_usd": -1.4470584483280664,
+  "realized_pnl_usd": -9.15803199200717,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
