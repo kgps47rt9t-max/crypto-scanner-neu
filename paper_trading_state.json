@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 599.5443943927164,
-      "last_price_at_utc": "2026-10-25T21:30:47.206200+00:00",
+      "last_price_usd": 600.178678465002,
+      "last_price_at_utc": "2026-10-25T21:45:34.719266+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "CATTLEAXE / SOL",
       "token_symbol": "CATTLEAXE",
       "entry_price_usd": 0.0012380595908068023,
-      "last_price_usd": 0.0012419116636301426,
-      "last_price_at_utc": "2026-10-25T21:30:47.206200+00:00",
+      "last_price_usd": 0.001188130424528953,
+      "last_price_at_utc": "2026-10-25T21:45:34.719266+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 16073.539713085887
     }
