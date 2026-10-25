@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 950.8419680079928,
+  "cash_usd": 968.024867677933,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,10 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 603.3610510994099,
-      "last_price_at_utc": "2026-10-25T16:45:35.233464+00:00",
+      "last_price_usd": 603.1146520016122,
+      "last_price_at_utc": "2026-10-25T17:00:54.949323+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
-    },
-    {
-      "opened_at_utc": "2026-10-25T12:15:34.151432+00:00",
-      "network": "eth",
-      "pool_address": "0x7dc9725d76c5462a5067c786d37adf3e748834af",
-      "pool_name": "EVMZONE / WETH 0.01%",
-      "token_symbol": "EVMZONE",
-      "entry_price_usd": 0.0184415045690086,
-      "last_price_usd": 0.0181384793219072,
-      "last_price_at_utc": "2026-10-25T16:45:35.233464+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 1079.087659335694
     }
   ],
   "seen_pools": [
@@ -43,7 +31,7 @@
     "eth:0x805a46c1c0071a900f92199471ee9d6f4cd558e0",
     "eth:0x7dc9725d76c5462a5067c786d37adf3e748834af"
   ],
-  "realized_pnl_usd": -9.15803199200717,
+  "realized_pnl_usd": -11.975132322066958,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
