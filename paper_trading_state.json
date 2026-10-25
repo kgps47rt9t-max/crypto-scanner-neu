@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 945.6283840094571,
+  "cash_usd": 962.9543593198473,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,10 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 600.178678465002,
-      "last_price_at_utc": "2026-10-25T21:45:34.719266+00:00",
+      "last_price_usd": 596.8261162381482,
+      "last_price_at_utc": "2026-10-25T22:00:55.721421+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
-    },
-    {
-      "opened_at_utc": "2026-10-25T19:45:36.485802+00:00",
-      "network": "solana",
-      "pool_address": "3p3uYa9AYzV7w2nHEJeo8ANkuuwhYUonQvhHS8LyrqJY",
-      "pool_name": "CATTLEAXE / SOL",
-      "token_symbol": "CATTLEAXE",
-      "entry_price_usd": 0.0012380595908068023,
-      "last_price_usd": 0.001188130424528953,
-      "last_price_at_utc": "2026-10-25T21:45:34.719266+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 16073.539713085887
     }
   ],
   "seen_pools": [
@@ -45,7 +33,7 @@
     "solana:3p3uya9ayzv7w2nhejeo8ankuuwhyuonqvhhs8lyrqjy",
     "solana:3txp9x2w1al9jtzf1tuawezmux4w3pwnvvahpjjd3maq"
   ],
-  "realized_pnl_usd": -14.371615990542871,
+  "realized_pnl_usd": -17.045640680152673,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
