@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 928.024867677933,
+  "cash_usd": 945.6283840094571,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 599.4248781964905,
-      "last_price_at_utc": "2026-10-25T20:46:24.908528+00:00",
+      "last_price_usd": 599.7383880803222,
+      "last_price_at_utc": "2026-10-25T21:00:56.405176+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,22 +21,10 @@
       "pool_name": "CATTLEAXE / SOL",
       "token_symbol": "CATTLEAXE",
       "entry_price_usd": 0.0012380595908068023,
-      "last_price_usd": 0.0011612912277401228,
-      "last_price_at_utc": "2026-10-25T20:46:24.908528+00:00",
+      "last_price_usd": 0.0011819138274971797,
+      "last_price_at_utc": "2026-10-25T21:00:56.405176+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 16073.539713085887
-    },
-    {
-      "opened_at_utc": "2026-10-25T19:45:36.485802+00:00",
-      "network": "solana",
-      "pool_address": "3tXP9X2W1aL9jtZF1tuAwEZMuX4w3PWNvVAHPJjd3MAq",
-      "pool_name": "SWORDOPE / SOL",
-      "token_symbol": "SWORDOPE",
-      "entry_price_usd": 0.0005325251119094592,
-      "last_price_usd": 0.0004975618794099834,
-      "last_price_at_utc": "2026-10-25T20:46:24.908528+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 37369.129746098115
     }
   ],
   "seen_pools": [
@@ -57,7 +45,7 @@
     "solana:3p3uya9ayzv7w2nhejeo8ankuuwhyuonqvhhs8lyrqjy",
     "solana:3txp9x2w1al9jtzf1tuawezmux4w3pwnvvahpjjd3maq"
   ],
-  "realized_pnl_usd": -11.975132322066958,
+  "realized_pnl_usd": -14.371615990542871,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
