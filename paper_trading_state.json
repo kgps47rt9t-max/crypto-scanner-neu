@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 604.8212019799685,
-      "last_price_at_utc": "2026-10-25T15:30:47.785227+00:00",
+      "last_price_usd": 604.059320577604,
+      "last_price_at_utc": "2026-10-25T15:45:35.490794+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "EVMZONE / WETH 0.01%",
       "token_symbol": "EVMZONE",
       "entry_price_usd": 0.0184415045690086,
-      "last_price_usd": 0.0185016765200585,
-      "last_price_at_utc": "2026-10-25T15:30:47.785227+00:00",
+      "last_price_usd": 0.0186100001674716,
+      "last_price_at_utc": "2026-10-25T15:45:35.490794+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 1079.087659335694
     }
