@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 592.5644200924677,
-      "last_price_at_utc": "2026-10-26T19:14:04.094185+00:00",
+      "last_price_usd": 593.1496349869243,
+      "last_price_at_utc": "2026-10-26T19:15:35.956196+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "USDF / SOL",
       "token_symbol": "USDF",
       "entry_price_usd": 0.009019692133281236,
-      "last_price_usd": 0.01026738198756112,
-      "last_price_at_utc": "2026-10-26T19:14:04.094185+00:00",
+      "last_price_usd": 0.010344600443814297,
+      "last_price_at_utc": "2026-10-26T19:15:35.956196+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 2206.2837296377497
     },
@@ -60,6 +60,13 @@
     "solana:9mgjpszild1tj43xms98bg3pvyoux9aclkobdsn8v8gp"
   ],
   "realized_pnl_usd": -17.045640680152673,
-  "missing_price_events": {},
+  "missing_price_events": {
+    "solana:9mgjpszild1tj43xms98bg3pvyoux9aclkobdsn8v8gp": {
+      "first_failed_at_utc": "2026-10-26T19:15:35.956196+00:00",
+      "last_failed_at_utc": "2026-10-26T19:15:35.956196+00:00",
+      "failed_attempts": 1,
+      "last_status": "REQUEST_ERROR"
+    }
+  },
   "test_status": "RUNNING"
 }
