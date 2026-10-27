@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 598.4323816103074,
-      "last_price_at_utc": "2026-10-27T05:30:47.744310+00:00",
+      "last_price_usd": 600.1665784691218,
+      "last_price_at_utc": "2026-10-27T05:45:35.306422+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "REMUS / SOL",
       "token_symbol": "REMUS",
       "entry_price_usd": 0.0015363845827220171,
-      "last_price_usd": 0.0015751545830587073,
-      "last_price_at_utc": "2026-10-27T05:30:47.744310+00:00",
+      "last_price_usd": 0.0016468392847351994,
+      "last_price_at_utc": "2026-10-27T05:45:35.306422+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 12952.486131267413
     }
