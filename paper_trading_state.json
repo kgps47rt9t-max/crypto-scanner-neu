@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 926.768654583702,
+  "cash_usd": 950.568676525404,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,8 +9,8 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 597.8232741459627,
-      "last_price_at_utc": "2026-10-27T00:15:45.759583+00:00",
+      "last_price_usd": 598.3424489026798,
+      "last_price_at_utc": "2026-10-27T00:30:48.169775+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,22 +21,10 @@
       "pool_name": "DOAS / SOL",
       "token_symbol": "DOAS",
       "entry_price_usd": 0.017729856262144697,
-      "last_price_usd": 0.02034956281410875,
-      "last_price_at_utc": "2026-10-27T00:15:45.759583+00:00",
+      "last_price_usd": 0.020472960953428508,
+      "last_price_at_utc": "2026-10-27T00:30:48.169775+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 1122.400526308203
-    },
-    {
-      "opened_at_utc": "2026-10-26T23:15:37.167273+00:00",
-      "network": "solana",
-      "pool_address": "2u6AhzYF3NGv6dKUtGfwrwdNrjB5A6t4eMHaMLmAT7aJ",
-      "pool_name": "XTO / SOL",
-      "token_symbol": "XTO",
-      "entry_price_usd": 0.0009539223119070852,
-      "last_price_usd": 0.0011059106065481464,
-      "last_price_at_utc": "2026-10-27T00:15:45.759583+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 20861.237599334312
     }
   ],
   "seen_pools": [
@@ -60,7 +48,7 @@
     "solana:9mgjpszild1tj43xms98bg3pvyoux9aclkobdsn8v8gp",
     "solana:2u6ahzyf3ngv6dkutgfwrwdnrjb5a6t4emhamlmat7aj"
   ],
-  "realized_pnl_usd": -13.231345416298048,
+  "realized_pnl_usd": -9.431323474595931,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
