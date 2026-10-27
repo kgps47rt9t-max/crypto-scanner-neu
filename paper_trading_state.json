@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 954.342022901409,
+  "cash_usd": 972.039915200688,
   "positions": [
     {
       "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
@@ -9,22 +9,10 @@
       "pool_name": "wXMR / SOL",
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 593.6946310256764,
-      "last_price_at_utc": "2026-10-27T07:45:36.114715+00:00",
+      "last_price_usd": 596.3282462442218,
+      "last_price_at_utc": "2026-10-27T08:00:55.875741+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
-    },
-    {
-      "opened_at_utc": "2026-10-27T03:00:59.331739+00:00",
-      "network": "solana",
-      "pool_address": "6JDiSPsWBwcSN8xBa4LNBzMZRikxksbxcto8J3ELR4cG",
-      "pool_name": "REMUS / SOL",
-      "token_symbol": "REMUS",
-      "entry_price_usd": 0.0015363845827220171,
-      "last_price_usd": 0.001441634168666838,
-      "last_price_at_utc": "2026-10-27T07:45:36.114715+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 12952.486131267413
     }
   ],
   "seen_pools": [
@@ -49,7 +37,7 @@
     "solana:2u6ahzyf3ngv6dkutgfwrwdnrjb5a6t4emhamlmat7aj",
     "solana:6jdispswbwcsn8xba4lnbzmzrikxksbxcto8j3elr4cg"
   ],
-  "realized_pnl_usd": -5.657977098591012,
+  "realized_pnl_usd": -7.960084799312035,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
