@@ -10,7 +10,7 @@
       "token_symbol": "wXMR",
       "entry_price_usd": 611.1942473563415,
       "last_price_usd": 598.7429029917624,
-      "last_price_at_utc": "2026-10-27T21:30:48.761266+00:00",
+      "last_price_at_utc": "2026-10-27T21:31:23.665327+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.03255920697237486
     },
@@ -21,8 +21,8 @@
       "pool_name": "Nothing / SOL",
       "token_symbol": "Nothing",
       "entry_price_usd": 0.0008797532631557933,
-      "last_price_usd": 0.0008978577021888012,
-      "last_price_at_utc": "2026-10-27T21:30:48.761266+00:00",
+      "last_price_usd": 0.0009048368349873904,
+      "last_price_at_utc": "2026-10-27T21:31:23.665327+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 22619.978616067896
     }
