@@ -23,6 +23,10 @@ jobs:
           python-version: "3.12"
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
+      - name: Python-Dateien auf Syntax prüfen
+        run: |
+          python -m py_compile scanner.py
+          python -m py_compile paper_trading.py
       - name: Scanner ausführen
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
