@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 977.5277782520253,
-  "positions": [],
+  "cash_usd": 957.5277782520253,
+  "positions": [
+    {
+      "opened_at_utc": "2026-11-01T20:27:31.504129+00:00",
+      "network": "solana",
+      "pool_address": "6BNptAEKGETQFGQgDWiDhFqAgAmHusyqXqJnLLw74Exw",
+      "pool_name": "AAPLCAT / SOL",
+      "token_symbol": "AAPLCAT",
+      "entry_price_usd": 0.0007635054674653856,
+      "last_price_usd": 0.0007635054674653856,
+      "last_price_at_utc": "2026-11-01T20:27:31.504129+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 26063.99148137363
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -24,7 +37,8 @@
     "solana:2u6ahzyf3ngv6dkutgfwrwdnrjb5a6t4emhamlmat7aj",
     "solana:6jdispswbwcsn8xba4lnbzmzrikxksbxcto8j3elr4cg",
     "solana:gfgxhqzmkf1v2mfs94ldmk8ckgf7rhzpjdzzttjjzkhq",
-    "solana:81jgrptmsqwc1rgwxutyyww27ruiatehuzwlydchhwdb"
+    "solana:81jgrptmsqwc1rgwxutyyww27ruiatehuzwlydchhwdb",
+    "solana:6bnptaekgetqfgqgdwidhfqagamhusyqxqjnllw74exw"
   ],
   "realized_pnl_usd": -22.472221747974753,
   "missing_price_events": {},
