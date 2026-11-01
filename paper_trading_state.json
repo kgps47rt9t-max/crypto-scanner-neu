@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 977.4164098499296,
-  "positions": [
-    {
-      "opened_at_utc": "2026-10-22T20:01:57.490819+00:00",
-      "network": "solana",
-      "pool_address": "BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV",
-      "pool_name": "wXMR / SOL",
-      "token_symbol": "wXMR",
-      "entry_price_usd": 611.1942473563415,
-      "last_price_usd": 594.8150087586586,
-      "last_price_at_utc": "2026-10-28T15:07:50.251183+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 0.03255920697237486
-    }
-  ],
+  "cash_usd": 997.0158860989696,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -38,7 +25,7 @@
     "solana:6jdispswbwcsn8xba4lnbzmzrikxksbxcto8j3elr4cg",
     "solana:gfgxhqzmkf1v2mfs94ldmk8ckgf7rhzpjdzzttjjzkhq"
   ],
-  "realized_pnl_usd": -2.583590150070549,
+  "realized_pnl_usd": -2.9841139010304545,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
