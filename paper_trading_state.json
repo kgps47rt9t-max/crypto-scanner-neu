@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 941.9253280492353,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-02T23:13:12.832239+00:00",
-      "network": "solana",
-      "pool_address": "HcGPz2eXV8SFcMVQ9fJPBd71bRLJVzUtd2avvv86GwbK",
-      "pool_name": "ANAKIN / SOL",
-      "token_symbol": "ANAKIN",
-      "entry_price_usd": 0.00010524028450233142,
-      "last_price_usd": 0.00010524028450233142,
-      "last_price_at_utc": "2026-11-02T23:13:12.832239+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 189091.08896944448
-    }
-  ],
+  "cash_usd": 968.9216850870287,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -42,7 +29,7 @@
     "eth:0xee4eabe3117a74a742608f228015676a44e8c40e513639dfde413fdf4962011b",
     "solana:hcgpz2exv8sfcmvq9fjpbd71brljvzutd2avvv86gwbk"
   ],
-  "realized_pnl_usd": -38.07467195076474,
+  "realized_pnl_usd": -31.078314912971383,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
