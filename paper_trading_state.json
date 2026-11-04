@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 968.9216850870287,
-  "positions": [],
+  "cash_usd": 948.9216850870287,
+  "positions": [
+    {
+      "opened_at_utc": "2026-11-04T14:51:39.347624+00:00",
+      "network": "solana",
+      "pool_address": "2Yx74Z677vrMWJn4QNm9AQThbxQi1DSXRYSiFk4RSMmA",
+      "pool_name": "ANONVOYAGE / SOL",
+      "token_symbol": "ANONVOYAGE",
+      "entry_price_usd": 0.00018386277913320958,
+      "last_price_usd": 0.00018386277913320958,
+      "last_price_at_utc": "2026-11-04T14:51:39.347624+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 108232.8902772776
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -27,7 +40,8 @@
     "solana:81jgrptmsqwc1rgwxutyyww27ruiatehuzwlydchhwdb",
     "solana:6bnptaekgetqfgqgdwidhfqagamhusyqxqjnllw74exw",
     "eth:0xee4eabe3117a74a742608f228015676a44e8c40e513639dfde413fdf4962011b",
-    "solana:hcgpz2exv8sfcmvq9fjpbd71brljvzutd2avvv86gwbk"
+    "solana:hcgpz2exv8sfcmvq9fjpbd71brljvzutd2avvv86gwbk",
+    "solana:2yx74z677vrmwjn4qnm9aqthbxqi1dsxrysifk4rsmma"
   ],
   "realized_pnl_usd": -31.078314912971383,
   "missing_price_events": {},
