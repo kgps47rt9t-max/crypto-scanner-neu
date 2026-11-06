@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 929.2291841991214,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-05T22:49:26.411307+00:00",
-      "network": "solana",
-      "pool_address": "GgGoctYNusmGdFpqmrC9pv8JX6JPG4mkm4RkeNzkakTo",
-      "pool_name": "GAVELDROP / SOL",
-      "token_symbol": "GAVELDROP",
-      "entry_price_usd": 0.00020066585794619273,
-      "last_price_usd": 0.00020066585794619273,
-      "last_price_at_utc": "2026-11-05T22:49:26.411307+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 99169.83488708905
-    }
-  ],
+  "cash_usd": 929.4677577100276,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -44,7 +31,7 @@
     "solana:2yx74z677vrmwjn4qnm9aqthbxqi1dsxrysifk4rsmma",
     "solana:gggoctynusmgdfpqmrc9pv8jx6jpg4mkm4rkenzkakto"
   ],
-  "realized_pnl_usd": -50.77081580087871,
+  "realized_pnl_usd": -70.53224228997243,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
