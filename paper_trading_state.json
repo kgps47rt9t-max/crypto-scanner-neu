@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 933.9332803532296,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-07T10:02:04.801551+00:00",
-      "network": "solana",
-      "pool_address": "6ZV8dyRdxH56Au2EbhpZZBMKpRP5ixBKPRJ7hB2pJ3rr",
-      "pool_name": "AMD / SOL",
-      "token_symbol": "AMD",
-      "entry_price_usd": 0.0012233135849548115,
-      "last_price_usd": 0.0012233135849548115,
-      "last_price_at_utc": "2026-11-07T10:02:04.801551+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 16267.292577099184
-    }
-  ],
+  "cash_usd": 933.9688633175613,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -46,7 +33,7 @@
     "solana:8gjmy6ipysxfmwwrpu9c7atssorjg6al88d9xttzslqe",
     "solana:6zv8dyrdxh56au2ebhpzzbmkprp5ixbkprj7hb2pj3rr"
   ],
-  "realized_pnl_usd": -46.066719646770466,
+  "realized_pnl_usd": -66.03113668243887,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
