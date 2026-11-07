@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 913.9688633175613,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-07T20:28:55.041378+00:00",
-      "network": "eth",
-      "pool_address": "0x443788ef13a2108291a44c60537d62a107042e52e0440152053af7a54d52c9cb",
-      "pool_name": "DACITY / ETH",
-      "token_symbol": "DACITY",
-      "entry_price_usd": 0.0162703032916703,
-      "last_price_usd": 0.0162703032916703,
-      "last_price_at_utc": "2026-11-07T20:28:55.041378+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 1223.0872186745253
-    }
-  ],
+  "cash_usd": 937.8483189761412,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -47,7 +34,7 @@
     "solana:6zv8dyrdxh56au2ebhpzzbmkprp5ixbkprj7hb2pj3rr",
     "eth:0x443788ef13a2108291a44c60537d62a107042e52e0440152053af7a54d52c9cb"
   ],
-  "realized_pnl_usd": -66.03113668243887,
+  "realized_pnl_usd": -62.15168102385891,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
