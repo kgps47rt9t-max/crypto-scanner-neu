@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 917.8483189761412,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-08T05:54:12.138906+00:00",
-      "network": "solana",
-      "pool_address": "4jNvPakstnTyAKV5PLzdHkr8BQR6LDoVDkYgAHiUpGn8",
-      "pool_name": "XTEN / SOL",
-      "token_symbol": "XTEN",
-      "entry_price_usd": 2.74589250548163e-05,
-      "last_price_usd": 2.74589250548163e-05,
-      "last_price_at_utc": "2026-11-08T05:54:12.138906+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 724718.8285875574
-    }
-  ],
+  "cash_usd": 948.2303033509122,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -48,7 +35,7 @@
     "eth:0x443788ef13a2108291a44c60537d62a107042e52e0440152053af7a54d52c9cb",
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8"
   ],
-  "realized_pnl_usd": -62.15168102385891,
+  "realized_pnl_usd": -51.76969664908789,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
