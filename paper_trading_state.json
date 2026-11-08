@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 928.2303033509122,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-08T18:29:16.890390+00:00",
-      "network": "eth",
-      "pool_address": "0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a",
-      "pool_name": "WASTED / ETH",
-      "token_symbol": "WASTED",
-      "entry_price_usd": 0.0225971043032439,
-      "last_price_usd": 0.0225971043032439,
-      "last_price_at_utc": "2026-11-08T18:29:16.890390+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 880.6438087354086
-    }
-  ],
+  "cash_usd": 943.7916476751013,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -49,7 +36,7 @@
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8",
     "eth:0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a"
   ],
-  "realized_pnl_usd": -51.76969664908789,
+  "realized_pnl_usd": -56.20835232489881,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
