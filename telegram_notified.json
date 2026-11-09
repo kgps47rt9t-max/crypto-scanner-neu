@@ -2,6 +2,7 @@
   "notified_pool_keys": [
     "eth:0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
     "eth:0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a",
+    "eth:0x11b815efb8f581194ae79006d24e0d814b7697f6",
     "eth:0x2287a9620adcbf6250dc71be9ee9b2d3a1ec85a464fc6f5c06669e8d07b61bba",
     "eth:0x443788ef13a2108291a44c60537d62a107042e52e0440152053af7a54d52c9cb",
     "eth:0x7dc9725d76c5462a5067c786d37adf3e748834af",
@@ -24,6 +25,7 @@
     "solana:3m9svgl4u6atkaiexf3xhqqnfmb6ijvzk3memcqaen1w",
     "solana:3p3uya9ayzv7w2nhejeo8ankuuwhyuonqvhhs8lyrqjy",
     "solana:3txp9x2w1al9jtzf1tuawezmux4w3pwnvvahpjjd3maq",
+    "solana:49imatqtoyabsyaqc8gafvq6aebfvdxsrh44oiatyyw6",
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8",
     "solana:6bnptaekgetqfgqgdwidhfqagamhusyqxqjnllw74exw",
     "solana:6dnxwecbtdnnstpb5tdnxzsfge3hmsngeuzhdue4b1ph",
