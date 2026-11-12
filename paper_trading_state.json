@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 923.7916476751013,
+  "cash_usd": 903.7916476751013,
   "positions": [
     {
       "opened_at_utc": "2026-11-10T10:24:52.460810+00:00",
@@ -10,9 +10,21 @@
       "token_symbol": "PREDICT",
       "entry_price_usd": 2.9048326596362158e-05,
       "last_price_usd": 3.2321787380689516e-05,
-      "last_price_at_utc": "2026-11-12T15:43:47.333410+00:00",
+      "last_price_at_utc": "2026-11-12T17:03:02.200171+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 685065.2802317417
+    },
+    {
+      "opened_at_utc": "2026-11-12T17:03:02.200171+00:00",
+      "network": "solana",
+      "pool_address": "3QWmDUPuJdYamM59L95yGCzcdKeHLcsXvZWDCoyRHQyw",
+      "pool_name": "UODF / SOL",
+      "token_symbol": "UODF",
+      "entry_price_usd": 0.22861044181912105,
+      "last_price_usd": 0.22861044181912105,
+      "last_price_at_utc": "2026-11-12T17:03:02.200171+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 87.04764245084257
     }
   ],
   "seen_pools": [
@@ -48,7 +60,8 @@
     "eth:0x443788ef13a2108291a44c60537d62a107042e52e0440152053af7a54d52c9cb",
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8",
     "eth:0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a",
-    "solana:nlnwd64foxowvdi5ohccqkbtty3gbqhazdjqhccmvsg"
+    "solana:nlnwd64foxowvdi5ohccqkbtty3gbqhazdjqhccmvsg",
+    "solana:3qwmdupujdyamm59l95ygczcdkehlcsxvzwdcoyrhqyw"
   ],
   "realized_pnl_usd": -56.20835232489881,
   "missing_price_events": {},
