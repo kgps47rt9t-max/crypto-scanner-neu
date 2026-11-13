@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 903.7916476751013,
+  "cash_usd": 883.7916476751013,
   "positions": [
     {
       "opened_at_utc": "2026-11-10T10:24:52.460810+00:00",
@@ -10,7 +10,7 @@
       "token_symbol": "PREDICT",
       "entry_price_usd": 2.9048326596362158e-05,
       "last_price_usd": 3.2321787380689516e-05,
-      "last_price_at_utc": "2026-11-13T18:29:26.542261+00:00",
+      "last_price_at_utc": "2026-11-13T23:50:59.678940+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 685065.2802317417
     },
@@ -25,6 +25,18 @@
       "last_price_at_utc": "2026-11-12T17:03:02.200171+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 87.04764245084257
+    },
+    {
+      "opened_at_utc": "2026-11-13T23:50:59.678940+00:00",
+      "network": "solana",
+      "pool_address": "GCApLjm8aviTumEXSYPCVMGK6Rer9KG7gUN4L9YKP394",
+      "pool_name": "SHARKBUX / SOL",
+      "token_symbol": "SHARKBUX",
+      "entry_price_usd": 0.00047620539705947026,
+      "last_price_usd": 0.00047620539705947026,
+      "last_price_at_utc": "2026-11-13T23:50:59.678940+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 41788.69060048644
     }
   ],
   "seen_pools": [
@@ -61,14 +73,15 @@
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8",
     "eth:0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a",
     "solana:nlnwd64foxowvdi5ohccqkbtty3gbqhazdjqhccmvsg",
-    "solana:3qwmdupujdyamm59l95ygczcdkehlcsxvzwdcoyrhqyw"
+    "solana:3qwmdupujdyamm59l95ygczcdkehlcsxvzwdcoyrhqyw",
+    "solana:gcapljm8avitumexsypcvmgk6rer9kg7gun4l9ykp394"
   ],
   "realized_pnl_usd": -56.20835232489881,
   "missing_price_events": {
     "solana:3qwmdupujdyamm59l95ygczcdkehlcsxvzwdcoyrhqyw": {
       "first_failed_at_utc": "2026-11-12T22:42:12.219504+00:00",
-      "last_failed_at_utc": "2026-11-13T18:29:26.542261+00:00",
-      "failed_attempts": 5,
+      "last_failed_at_utc": "2026-11-13T23:50:59.678940+00:00",
+      "failed_attempts": 6,
       "last_status": "API_RATE_LIMIT"
     }
   },
