@@ -10,7 +10,7 @@
       "token_symbol": "PREDICT",
       "entry_price_usd": 2.9048326596362158e-05,
       "last_price_usd": 3.2321787380689516e-05,
-      "last_price_at_utc": "2026-11-16T17:49:08.937344+00:00",
+      "last_price_at_utc": "2026-11-16T19:50:07.233519+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 685065.2802317417
     },
@@ -68,8 +68,8 @@
   "missing_price_events": {
     "solana:gcapljm8avitumexsypcvmgk6rer9kg7gun4l9ykp394": {
       "first_failed_at_utc": "2026-11-14T06:10:28.405786+00:00",
-      "last_failed_at_utc": "2026-11-16T17:49:08.937344+00:00",
-      "failed_attempts": 14,
+      "last_failed_at_utc": "2026-11-16T19:50:07.233519+00:00",
+      "failed_attempts": 15,
       "last_status": "API_RATE_LIMIT"
     }
   },
