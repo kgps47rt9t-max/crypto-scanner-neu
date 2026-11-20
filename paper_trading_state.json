@@ -9,8 +9,8 @@
       "pool_name": "TTWO / USDC",
       "token_symbol": "TTWO",
       "entry_price_usd": 218.67339190445026,
-      "last_price_usd": 208.95679665419965,
-      "last_price_at_utc": "2026-11-20T00:54:43.376966+00:00",
+      "last_price_usd": 208.05986657322126,
+      "last_price_at_utc": "2026-11-20T04:32:47.360547+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.09100329869440787
     }
