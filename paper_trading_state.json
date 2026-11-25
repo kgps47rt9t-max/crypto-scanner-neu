@@ -9,8 +9,8 @@
       "pool_name": "TTWO / USDC",
       "token_symbol": "TTWO",
       "entry_price_usd": 218.67339190445026,
-      "last_price_usd": 219.12091382593348,
-      "last_price_at_utc": "2026-11-25T02:45:59.482980+00:00",
+      "last_price_usd": 218.65735579782077,
+      "last_price_at_utc": "2026-11-25T12:43:12.088253+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 0.09100329869440787
     },
@@ -68,6 +68,13 @@
     "solana:cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg"
   ],
   "realized_pnl_usd": -110.05930973648289,
-  "missing_price_events": {},
+  "missing_price_events": {
+    "solana:cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg": {
+      "first_failed_at_utc": "2026-11-25T12:43:12.088253+00:00",
+      "last_failed_at_utc": "2026-11-25T12:43:12.088253+00:00",
+      "failed_attempts": 1,
+      "last_status": "API_RATE_LIMIT"
+    }
+  },
   "test_status": "RUNNING"
 }
