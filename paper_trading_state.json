@@ -1,18 +1,18 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 870.4206439453615,
+  "cash_usd": 850.4388334275837,
   "positions": [
     {
-      "opened_at_utc": "2026-11-25T02:45:59.482980+00:00",
+      "opened_at_utc": "2026-11-26T04:07:02.240642+00:00",
       "network": "solana",
-      "pool_address": "CpfB8pTVj8Uzu55nKj6sX4KmV6zVe7J2t3C22mLgCVGg",
-      "pool_name": "GROKIA / SOL",
-      "token_symbol": "GROKIA",
-      "entry_price_usd": 0.001969362540664346,
-      "last_price_usd": 0.001969362540664346,
-      "last_price_at_utc": "2026-11-25T02:45:59.482980+00:00",
+      "pool_address": "rDxFmGsvvkuorYBmFgRwMCVHUq8jcruVo5eGvmzQZvX",
+      "pool_name": "ATX / SOL",
+      "token_symbol": "ATX",
+      "entry_price_usd": 2.0173278358936426,
+      "last_price_usd": 2.0173278358936426,
+      "last_price_at_utc": "2026-11-26T04:07:02.240642+00:00",
       "position_usd": 20.0,
-      "quantity_after_entry_costs": 10104.792585973999
+      "quantity_after_entry_costs": 9.864534482658655
     }
   ],
   "seen_pools": [
@@ -53,16 +53,10 @@
     "solana:gcapljm8avitumexsypcvmgk6rer9kg7gun4l9ykp394",
     "eth:0xb32495e38564540ff500e473b85e6d6c698352958061dd6d4c179997810b4a58",
     "solana:56qw1m7pe5tdbeg9htqmcb943lt3psauvybdnx4uacxh",
-    "solana:cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg"
+    "solana:cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg",
+    "solana:rdxfmgsvvkuorybmfgrwmcvhuq8jcruvo5egvmzqzvx"
   ],
-  "realized_pnl_usd": -109.57935605463861,
-  "missing_price_events": {
-    "solana:cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg": {
-      "first_failed_at_utc": "2026-11-25T12:43:12.088253+00:00",
-      "last_failed_at_utc": "2026-11-25T21:59:21.770879+00:00",
-      "failed_attempts": 2,
-      "last_status": "API_RATE_LIMIT"
-    }
-  },
+  "realized_pnl_usd": -129.56116657241634,
+  "missing_price_events": {},
   "test_status": "RUNNING"
 }
