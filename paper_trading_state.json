@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 854.6998795433192,
-  "positions": [
-    {
-      "opened_at_utc": "2026-11-27T04:57:48.669101+00:00",
-      "network": "solana",
-      "pool_address": "HEtoZXTuBx3GiLAXjyfwU47wb2Ad3Sr7eYmJjvZyJqdZ",
-      "pool_name": "ATX / SOL",
-      "token_symbol": "ATX",
-      "entry_price_usd": 0.0530660834420915,
-      "last_price_usd": 0.0530660834420915,
-      "last_price_at_utc": "2026-11-27T04:57:48.669101+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 375.0041214501146
-    }
-  ],
+  "cash_usd": 854.7005323535176,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -57,7 +44,7 @@
     "solana:rdxfmgsvvkuorybmfgrwmcvhuq8jcruvo5egvmzqzvx",
     "solana:hetozxtubx3gilaxjyfwu47wb2ad3sr7eymjjvzyjqdz"
   ],
-  "realized_pnl_usd": -125.30012045668093,
+  "realized_pnl_usd": -145.29946764648247,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
