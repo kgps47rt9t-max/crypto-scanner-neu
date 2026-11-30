@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 852.7892487228795,
-  "positions": [],
+  "cash_usd": 832.7892487228795,
+  "positions": [
+    {
+      "opened_at_utc": "2026-11-30T23:40:04.016243+00:00",
+      "network": "solana",
+      "pool_address": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+      "pool_name": "GROKTIMUS / SOL",
+      "token_symbol": "GROKTIMUS",
+      "entry_price_usd": 0.001792801616948646,
+      "last_price_usd": 0.001792801616948646,
+      "last_price_at_utc": "2026-11-30T23:40:04.016243+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 11099.945365884856
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -45,7 +58,8 @@
     "solana:hetozxtubx3gilaxjyfwu47wb2ad3sr7eymjjvzyjqdz",
     "solana:gtg8nbpx5t4hibzjfjb9fvzyp6wchjaw3btu21kcv796",
     "eth:0x66023c99b094aefb60152c2d6490ca8ebadc224bde5847042c3b9f1a15cf0382",
-    "solana:8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl"
+    "solana:8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
+    "solana:2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf"
   ],
   "realized_pnl_usd": -147.2107512771206,
   "missing_price_events": {},
