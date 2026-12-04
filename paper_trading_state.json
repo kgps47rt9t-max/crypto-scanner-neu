@@ -1,6 +1,6 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 821.3899367066148,
+  "cash_usd": 801.3899367066148,
   "positions": [
     {
       "opened_at_utc": "2026-12-02T10:47:02.538424+00:00",
@@ -9,10 +9,22 @@
       "pool_name": "Chadmas / SOL",
       "token_symbol": "Chadmas",
       "entry_price_usd": 0.00022656824148024,
-      "last_price_usd": 0.0002313590183446095,
-      "last_price_at_utc": "2026-12-04T08:22:54.900160+00:00",
+      "last_price_usd": 0.0002324164589725594,
+      "last_price_at_utc": "2026-12-04T17:24:04.192934+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 87832.25693939794
+    },
+    {
+      "opened_at_utc": "2026-12-04T17:24:04.192934+00:00",
+      "network": "solana",
+      "pool_address": "BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR",
+      "pool_name": "VIDA / SOL",
+      "token_symbol": "VIDA",
+      "entry_price_usd": 1.0150178463070796,
+      "last_price_usd": 1.0150178463070796,
+      "last_price_at_utc": "2026-12-04T17:24:04.192934+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 19.605566613830284
     }
   ],
   "seen_pools": [
@@ -60,7 +72,8 @@
     "eth:0x66023c99b094aefb60152c2d6490ca8ebadc224bde5847042c3b9f1a15cf0382",
     "solana:8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
     "solana:2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-    "solana:4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx"
+    "solana:4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
+    "solana:bx46tros75c1u3yjtwmbima5phxmc2w9wwyccpaj89or"
   ],
   "realized_pnl_usd": -158.6100632933854,
   "missing_price_events": {},
