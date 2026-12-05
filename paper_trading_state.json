@@ -9,8 +9,8 @@
       "pool_name": "Chadmas / SOL",
       "token_symbol": "Chadmas",
       "entry_price_usd": 0.00022656824148024,
-      "last_price_usd": 0.0002177194641074595,
-      "last_price_at_utc": "2026-12-05T05:41:50.695027+00:00",
+      "last_price_usd": 0.0002187012381994227,
+      "last_price_at_utc": "2026-12-05T07:36:18.876193+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 87832.25693939794
     },
@@ -79,8 +79,8 @@
   "missing_price_events": {
     "solana:bx46tros75c1u3yjtwmbima5phxmc2w9wwyccpaj89or": {
       "first_failed_at_utc": "2026-12-05T00:09:54.249924+00:00",
-      "last_failed_at_utc": "2026-12-05T05:41:50.695027+00:00",
-      "failed_attempts": 2,
+      "last_failed_at_utc": "2026-12-05T07:36:18.876193+00:00",
+      "failed_attempts": 3,
       "last_status": "API_RATE_LIMIT"
     }
   },
