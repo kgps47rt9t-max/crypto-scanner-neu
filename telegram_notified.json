@@ -1,6 +1,7 @@
 {
   "notified_pool_keys": [
     "eth:0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
+    "eth:0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
     "eth:0x0d91d99940708eb5c4947a9ba71b4a737fc88f00fee9a2e2ec5bbe04cb2d8a6a",
     "eth:0x11b815efb8f581194ae79006d24e0d814b7697f6",
     "eth:0x2287a9620adcbf6250dc71be9ee9b2d3a1ec85a464fc6f5c06669e8d07b61bba",
@@ -39,6 +40,7 @@
     "solana:49imatqtoyabsyaqc8gafvq6aebfvdxsrh44oiatyyw6",
     "solana:4h7r5jzaq6pgnjfud12aeuqjrqygwz2yhpsra6sh1rxt",
     "solana:4jnvpakstntyakv5plzdhkr8bqr6ldovdkygahiupgn8",
+    "solana:4p7b29rzvjvcvbzjuszdjjimdwe6ywu8jhoduxgygn7m",
     "solana:4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
     "solana:51kn4und5bwryfrftp1efw4upl8t4vtphz6okmlhr5ie",
     "solana:51v5bapgaz3vj4sijeolgnzaqnxgr4vps8gsbkmszx71",

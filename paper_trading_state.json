@@ -1,18 +1,30 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 825.8154159748398,
+  "cash_usd": 818.0466655929602,
   "positions": [
     {
-      "opened_at_utc": "2026-12-04T17:24:04.192934+00:00",
+      "opened_at_utc": "2026-12-06T03:53:31.333128+00:00",
       "network": "solana",
-      "pool_address": "BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR",
-      "pool_name": "VIDA / SOL",
-      "token_symbol": "VIDA",
-      "entry_price_usd": 1.0150178463070796,
-      "last_price_usd": 1.0150178463070796,
-      "last_price_at_utc": "2026-12-04T17:24:04.192934+00:00",
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "pool_name": "QAURA / SOL",
+      "token_symbol": "QAURA",
+      "entry_price_usd": 0.00039976603044751416,
+      "last_price_usd": 0.00039976603044751416,
+      "last_price_at_utc": "2026-12-06T03:53:31.333128+00:00",
       "position_usd": 20.0,
-      "quantity_after_entry_costs": 19.605566613830284
+      "quantity_after_entry_costs": 49779.116994315744
+    },
+    {
+      "opened_at_utc": "2026-12-06T03:53:31.333128+00:00",
+      "network": "solana",
+      "pool_address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+      "pool_name": "QI / SOL",
+      "token_symbol": "QI",
+      "entry_price_usd": 0.001772526941379196,
+      "last_price_usd": 0.001772526941379196,
+      "last_price_at_utc": "2026-12-06T03:53:31.333128+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 11226.909749826364
     }
   ],
   "seen_pools": [
@@ -61,16 +73,11 @@
     "solana:8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
     "solana:2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
     "solana:4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
-    "solana:bx46tros75c1u3yjtwmbima5phxmc2w9wwyccpaj89or"
+    "solana:bx46tros75c1u3yjtwmbima5phxmc2w9wwyccpaj89or",
+    "solana:4p7b29rzvjvcvbzjuszdjjimdwe6ywu8jhoduxgygn7m",
+    "solana:bw6qdjtjvoaz54nifh7wr7fckbwcx6vhpmesxj8fguup"
   ],
-  "realized_pnl_usd": -154.18458402516038,
-  "missing_price_events": {
-    "solana:bx46tros75c1u3yjtwmbima5phxmc2w9wwyccpaj89or": {
-      "first_failed_at_utc": "2026-12-05T00:09:54.249924+00:00",
-      "last_failed_at_utc": "2026-12-05T22:49:51.201677+00:00",
-      "failed_attempts": 5,
-      "last_status": "API_RATE_LIMIT"
-    }
-  },
+  "realized_pnl_usd": -141.95333440704005,
+  "missing_price_events": {},
   "test_status": "RUNNING"
 }
