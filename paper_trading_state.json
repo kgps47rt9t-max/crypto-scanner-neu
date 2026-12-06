@@ -9,8 +9,8 @@
       "pool_name": "QI / SOL",
       "token_symbol": "QI",
       "entry_price_usd": 0.001772526941379196,
-      "last_price_usd": 0.001772526941379196,
-      "last_price_at_utc": "2026-12-06T03:53:31.333128+00:00",
+      "last_price_usd": 0.0018204722943070786,
+      "last_price_at_utc": "2026-12-06T13:19:01.734844+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 11226.909749826364
     }
@@ -66,13 +66,6 @@
     "solana:bw6qdjtjvoaz54nifh7wr7fckbwcx6vhpmesxj8fguup"
   ],
   "realized_pnl_usd": -160.140062988614,
-  "missing_price_events": {
-    "solana:bw6qdjtjvoaz54nifh7wr7fckbwcx6vhpmesxj8fguup": {
-      "first_failed_at_utc": "2026-12-06T13:14:59.910541+00:00",
-      "last_failed_at_utc": "2026-12-06T13:14:59.910541+00:00",
-      "failed_attempts": 1,
-      "last_status": "API_RATE_LIMIT"
-    }
-  },
+  "missing_price_events": {},
   "test_status": "RUNNING"
 }
