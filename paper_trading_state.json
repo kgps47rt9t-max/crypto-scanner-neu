@@ -9,8 +9,8 @@
       "pool_name": "BEAT / SOL",
       "token_symbol": "BEAT",
       "entry_price_usd": 0.00038924169524594455,
-      "last_price_usd": 0.00038924169524594455,
-      "last_price_at_utc": "2026-12-14T04:38:03.299440+00:00",
+      "last_price_usd": 0.0004150916670023165,
+      "last_price_at_utc": "2026-12-14T10:40:20.081869+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 51125.047092979265
     }
