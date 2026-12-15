@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 786.2782670403598,
-  "positions": [
-    {
-      "opened_at_utc": "2026-12-14T04:38:03.299440+00:00",
-      "network": "solana",
-      "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
-      "pool_name": "BEAT / SOL",
-      "token_symbol": "BEAT",
-      "entry_price_usd": 0.00038924169524594455,
-      "last_price_usd": 0.0004150916670023165,
-      "last_price_at_utc": "2026-12-14T10:40:20.081869+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 51125.047092979265
-    }
-  ],
+  "cash_usd": 801.79016652351,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -70,7 +57,7 @@
     "solana:brymedvycpztps3xdzru3dwsi37etzeqw6bzkawvgnwu",
     "solana:12y22nrwkkem7evms59xr8vfcbolu1aqspmtv77dqxv2"
   ],
-  "realized_pnl_usd": -193.7217329596405,
+  "realized_pnl_usd": -198.20983347649025,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
