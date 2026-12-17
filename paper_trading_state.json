@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 801.79016652351,
-  "positions": [],
+  "cash_usd": 781.79016652351,
+  "positions": [
+    {
+      "opened_at_utc": "2026-12-17T02:46:37.026038+00:00",
+      "network": "solana",
+      "pool_address": "J1fjRHoxwStsgYphA3JmZPorm89oyrNq3bBrJDg1vvhf",
+      "pool_name": "MCU / SOL",
+      "token_symbol": "MCU",
+      "entry_price_usd": 3.489333023267316,
+      "last_price_usd": 3.489333023267316,
+      "last_price_at_utc": "2026-12-17T02:46:37.026038+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 5.7030956538984015
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -55,7 +68,8 @@
     "solana:j7a6wcrixya2cdml9m4xv4ncyarwuuptwnvgnatojyzh",
     "eth:0xadff5d4f97a4a5c897429f4fc77090d246b5f0e7",
     "solana:brymedvycpztps3xdzru3dwsi37etzeqw6bzkawvgnwu",
-    "solana:12y22nrwkkem7evms59xr8vfcbolu1aqspmtv77dqxv2"
+    "solana:12y22nrwkkem7evms59xr8vfcbolu1aqspmtv77dqxv2",
+    "solana:j1fjrhoxwstsgypha3jmzporm89oyrnq3bbrjdg1vvhf"
   ],
   "realized_pnl_usd": -198.20983347649025,
   "missing_price_events": {},
