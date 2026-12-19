@@ -1,20 +1,7 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 769.5460213728092,
-  "positions": [
-    {
-      "opened_at_utc": "2026-12-19T00:23:36.746241+00:00",
-      "network": "solana",
-      "pool_address": "BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg",
-      "pool_name": "USFF / SOL",
-      "token_symbol": "USFF",
-      "entry_price_usd": 0.46270763764523704,
-      "last_price_usd": 0.5036419652056127,
-      "last_price_at_utc": "2026-12-19T10:59:59.290676+00:00",
-      "position_usd": 20.0,
-      "quantity_after_entry_costs": 43.00771887248929
-    }
-  ],
+  "cash_usd": 794.7576563892017,
+  "positions": [],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -73,7 +60,7 @@
     "solana:4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
     "solana:bakq1hkahfqsli5offbfphppirurg1a1swmtp9xb3byg"
   ],
-  "realized_pnl_usd": -210.45397862719102,
+  "realized_pnl_usd": -205.24234361079857,
   "missing_price_events": {},
   "test_status": "RUNNING"
 }
