@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 779.9139799193833,
-  "positions": [],
+  "cash_usd": 759.9139799193833,
+  "positions": [
+    {
+      "opened_at_utc": "2026-12-20T18:48:27.298897+00:00",
+      "network": "solana",
+      "pool_address": "CLbgx4CERXguPAuFWKmUHYkk2EftguU6dr3WhCAH7sYr",
+      "pool_name": "P27 / SOL",
+      "token_symbol": "P27",
+      "entry_price_usd": 0.025747011585294504,
+      "last_price_usd": 0.025747011585294504,
+      "last_price_at_utc": "2026-12-20T18:48:27.298897+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 772.9052334510912
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -59,7 +72,8 @@
     "solana:j1fjrhoxwstsgypha3jmzporm89oyrnq3bbrjdg1vvhf",
     "solana:4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
     "solana:bakq1hkahfqsli5offbfphppirurg1a1swmtp9xb3byg",
-    "solana:9jdazgypdwfwvxtjrvygnmmeqxsej8hhmxhhsd6q8cg6"
+    "solana:9jdazgypdwfwvxtjrvygnmmeqxsej8hhmxhhsd6q8cg6",
+    "solana:clbgx4cerxgupaufwkmuhykk2eftguu6dr3whcah7syr"
   ],
   "realized_pnl_usd": -220.08602008061686,
   "missing_price_events": {},
