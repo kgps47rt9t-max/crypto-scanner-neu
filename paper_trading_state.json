@@ -9,8 +9,8 @@
       "pool_name": "P27 / SOL",
       "token_symbol": "P27",
       "entry_price_usd": 0.025747011585294504,
-      "last_price_usd": 0.025747011585294504,
-      "last_price_at_utc": "2026-12-20T18:48:27.298897+00:00",
+      "last_price_usd": 0.0263298248185195,
+      "last_price_at_utc": "2026-12-20T22:18:29.923416+00:00",
       "position_usd": 20.0,
       "quantity_after_entry_costs": 772.9052334510912
     }
