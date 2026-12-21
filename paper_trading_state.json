@@ -1,7 +1,20 @@
 {
   "started_at_utc": "2026-10-22T18:51:33.664372+00:00",
-  "cash_usd": 759.9149662611493,
-  "positions": [],
+  "cash_usd": 739.9149662611493,
+  "positions": [
+    {
+      "opened_at_utc": "2026-12-21T07:51:18.090460+00:00",
+      "network": "solana",
+      "pool_address": "CxTWdcJjXRrrMQgN9KdtFzqLMvhnpCpSdr3G9V4Wg8ZV",
+      "pool_name": "USFF / SOL",
+      "token_symbol": "USFF",
+      "entry_price_usd": 0.12002384095236633,
+      "last_price_usd": 0.12002384095236633,
+      "last_price_at_utc": "2026-12-21T07:51:18.090460+00:00",
+      "position_usd": 20.0,
+      "quantity_after_entry_costs": 165.80039300606686
+    }
+  ],
   "seen_pools": [
     "solana:gs1bqcy4w3scfjmo5ch9c1xggbuqnpvjowy7yc7pjgdl",
     "eth:0xd262227cd6ad883b3d85c5138f017f90aaac0ff3ce69136c36a7280dbd009a03",
@@ -60,7 +73,8 @@
     "solana:4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
     "solana:bakq1hkahfqsli5offbfphppirurg1a1swmtp9xb3byg",
     "solana:9jdazgypdwfwvxtjrvygnmmeqxsej8hhmxhhsd6q8cg6",
-    "solana:clbgx4cerxgupaufwkmuhykk2eftguu6dr3whcah7syr"
+    "solana:clbgx4cerxgupaufwkmuhykk2eftguu6dr3whcah7syr",
+    "solana:cxtwdcjjxrrrmqgn9kdtfzqlmvhnpcpsdr3g9v4wg8zv"
   ],
   "realized_pnl_usd": -240.08503373885088,
   "missing_price_events": {},
